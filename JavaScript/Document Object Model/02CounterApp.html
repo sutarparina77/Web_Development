@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App</title>
+    <link rel="stylesheet" href="./02Style.css">
+</head>
+<body>
+    <h1 id="count">0</h1> 
+    <button id="increase">+</button> 
+    <button id="decrease">-</button>
+
+    <script>
+        let Cnt = 0;
+        const countDisplay = document.getElementById("count"); 
+        const increaseButton = document.getElementById("increase"); 
+        const decreaseButton = document.getElementById("decrease"); 
+        increaseButton.addEventListener("click", function () 
+        {    
+            Cnt++;    
+            countDisplay.textContent = Cnt; 
+        }); 
+        decreaseButton.addEventListener("click", function () 
+        {    
+            Cnt--;    
+            countDisplay.textContent = Cnt; 
+        });
+
+    </script>
+</body>
+</html>
