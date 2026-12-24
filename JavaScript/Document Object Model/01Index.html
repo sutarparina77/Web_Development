@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Basics</title>
+</head>
+<body>
+    <h1 id="title">Welcome in JS DOM !!</h1>
+    <p>HTML</p>
+    <p>CSS</p>
+    <p>Bootstrap</p>
+    <p>JS</p>
+
+    <button id="btn">Join Now</button> 
+    <p id="note">Nothing happened</p>
+
+    <script>
+        // document.querySelector(".box"); 
+        // document.querySelector("#title"); 
+        // document.querySelector("p");
+        // document.getElementById("title").textContent = "Welcome Developers !!!";
+
+        const title = document.getElementById("title");
+        title.style.color = "blue"; 
+        title.style.fontSize = "40px";
+
+        const ClickBtn = document.getElementById("btn"); 
+        const message = document.getElementById("note"); 
+        ClickBtn.style.backgroundColor = "purple";
+        ClickBtn.style.color = "white";
+        ClickBtn.addEventListener("click", function () 
+        {    
+            message.textContent = "Success"; 
+            
+        });
+    </script>
+</body>
+</html>
