@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crete New Element in DOM</title>
+</head>
+<body>
+    <script>
+        const div = document.createElement('div');
+        console.log(div);
+        div.className = "main";
+        div.id = Math.round(math.random() * 10 + 1);
+        div.setAttribute("title", "Fork Infosystem");
+        div.style.backgroundColor = "brown";
+        div.style.padding = "12px";
+        div.innerText = "Fork Infosystem"
+        const addtext = document.createTextNode("Fork Infosystem");
+        div.appendChild(addtext);
+        document.body.appendChild(div);
+    </script>
+</body>
+</html>
